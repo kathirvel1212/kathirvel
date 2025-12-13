@@ -5,9 +5,9 @@ import{Routes,Route} from"react-router-dom"
 import Home from "./components/Home";
 import About from "./components/page/About";
 import { Link } from "react-router-dom";
-import Service from "./components/page/service";
+import Service from "./components/page/Service";
 import UseState from "./hooks/UseState";
-import Contact from "./components/page/contact";
+import Contact from "./components/page/Contact";
 import UseEffect from "./hooks/Useeffect";
 import Form from "./components/form";
 const App=()=>{
