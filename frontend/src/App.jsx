@@ -8,7 +8,7 @@ import { Link } from "react-router-dom";
 import Service from "./components/page/Service";
 import UseState from "./hooks/UseState";
 import Contact from "./components/page/Contact";
-import Useeffect from "./hooks/Useeffect";
+import UseEffect from "./components/page/UseEffect";
 import Form from "./components/form";
 const App=()=>{
   return(
@@ -20,7 +20,7 @@ const App=()=>{
      <Route path="/service" element={<Service/>}/>
      <Route path="/contact" element={<Contact/>}/>
      <Route path="/useState" element={<UseState/>}/>
-     <Route path="/useEffect" element={<Useeffect/>}/>
+     <Route path="/useEffect" element={<UseEffect/>}/>
      <Route path="/form" element={<Form/>}/>
      </Routes>
     </>
