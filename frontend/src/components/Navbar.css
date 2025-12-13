@@ -1,0 +1,9 @@
+0.navbar{
+    background-color:
+}
+ul{
+    display:flex;
+    list-style: none;
+    color:blue;
+    justify-content: space-around;
+}
