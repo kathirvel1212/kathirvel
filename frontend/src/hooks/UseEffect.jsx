@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react'
 
-const UseEffect = () => {
+const Useeffect = () => {
 const [count,setCount] =useState(0);
 const [value,setvalue] =useState(0);
  
@@ -19,4 +19,4 @@ return (
   )
 }
 
-export default UseEffect
+export default Useeffect
