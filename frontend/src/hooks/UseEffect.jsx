@@ -2,7 +2,7 @@ import React, { useEffect } from 'react'
 
 const UseEffect = () => {
 const [count,setCount] =useState(0);
-const [count,setvalue] =useState(0);
+const [value,setvalue] =useState(0);
  
  
 useEffect(()=>{

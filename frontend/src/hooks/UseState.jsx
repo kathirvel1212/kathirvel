@@ -15,6 +15,9 @@ const UseState =() => {
         <input type="text" onChange={(e) =>setValue(e.target.value)} placehloder="enter the value"/>
         <h1>{count}</h1>
         <button onClick={handleDecrement}>Decrement</button>
+        </div>
+    )
+}
       
       
 export default UseState;

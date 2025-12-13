@@ -1,4 +1,4 @@
-import React,{ UseState } from 'react
+import React,{ UseState } from 'react'
 
 const Service = () => {
     const [show,setShow] = useState(true);
@@ -13,4 +13,4 @@ const Service = () => {
     
     )
     }
-}
+export default Service
