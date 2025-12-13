@@ -9,13 +9,13 @@ import Service from "./components/page/Service";
 import UseState from "./hooks/UseState";
 import Contact from "./components/page/Contact";
 import UseEffect from "./components/page/UseEffect";
-import Form from "./components/form";
+import Form from "./components/page/Form";
 const App=()=>{
   return(
     <>
     <Navbar/>
     <Routes>
-     <Route path="/" element={<Home name="kathir" dept="CSE"/>}/>
+     <Route path="/" element={<Home/>}/>
      <Route path="/about" element={<About/>}/>
      <Route path="/service" element={<Service/>}/>
      <Route path="/contact" element={<Contact/>}/>
